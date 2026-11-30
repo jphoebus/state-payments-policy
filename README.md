@@ -1,6 +1,6 @@
 # Is It a Loan? How States Regulate Earned Wage Access and Interchange on Tax and Tips
 
-How states classify earned wage access, what their laws require, how a federal bill would change what states can decide, and how Illinois and Colorado handled card interchange fees on sales tax and tips. Current as of October 12, 2026.
+How states classify earned wage access, what their laws require, how a federal bill would change what states can decide, and how Illinois and Colorado handled card interchange fees on sales tax and tips. Current as of November 30, 2026.
 
 **Interactive version:** [jphoebus.github.io/state-payments-policy](https://jphoebus.github.io/state-payments-policy/)
 
@@ -28,12 +28,12 @@ Nevada, Missouri, Wisconsin, Kansas, South Carolina, Utah, Arkansas, Indiana, Lo
 ## What to watch
 
 - Fall 2026: House floor action on H.R. 9330; any Senate companion.
-- Fall 2026: Whether Illinois appeals the June and September injunctions (not confirmed).
 - December 31, 2026: Ohio’s 136th General Assembly ends, with SB 117 and HB 152 in committee.
 - January 2027: New sessions, including whether interchange bills held for study return.
 - March 1, 2027: First annual earned wage access reports due in Louisiana.
 - July 1, 2027: Illinois’ interchange law takes effect for institutions not covered by the injunction.
 - December 31, 2029: Nevada’s law expires unless extended.
+- Pending: The Seventh Circuit appeal of the district court’s ruling on the Illinois law, with the bank plaintiffs’ response brief next (as reported).
 
 The question I expect to shape the next cycle: whether Congress settles the loan question for every state, or leaves it with states that have already answered it in different ways.
 
