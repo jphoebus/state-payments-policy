@@ -27,8 +27,8 @@ Nevada, Missouri, Wisconsin, Kansas, South Carolina, Utah, Arkansas, Indiana, Lo
 
 ## What to watch
 
-- Fall 2026: House floor action on H.R. 9330; any Senate companion.
 - December 31, 2026: Ohio’s 136th General Assembly ends, with SB 117 and HB 152 in committee.
+- January 3, 2027: The 119th Congress ends. H.R. 9330, on the House calendar since Sept. 1, 2026 without a floor vote, expires unless enacted by then and would need to be reintroduced in the next Congress.
 - January 2027: New sessions, including whether interchange bills held for study return.
 - January 11, 2027: The Illinois Attorney General’s reply brief, if any, is due in the consolidated Seventh Circuit appeals (Nos. 26-3082 and 26-3106).
 - February 2027: Seventh Circuit oral argument, to be held before the end of the month and scheduled by separate order.
